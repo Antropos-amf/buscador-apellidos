@@ -12,3 +12,7 @@ Buscador de apellidos en cinco documentos coloniales y de inicios de la Repúbli
 **Fuentes:** Víctor Sanabria Martínez, *Genealogías de Cartago hasta 1850* (San José, 1957), solo su índice y datos agregados; y Octavio Quesada Vargas, *Límites San José–Heredia y de Santo Domingo–San Isidro de Heredia* (San José, 1910). Sistematización: Antropos, para el proyecto «De la Gran Toyopán al Presente» (UCASI, con colaboración académica de la Universidad de Costa Rica).
 
 Página estática de un solo archivo (`index.html`), sin dependencias externas.
+
+## Licencia
+
+© 2026 Alfredo Montero Fonseca. Contenido propio con licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). No cubre las obras de Quesada (1910) y Sanabria (1957). [Cómo citar](https://historiadesanisidrodeheredia.com/sobre-el-proyecto/#licencia).
